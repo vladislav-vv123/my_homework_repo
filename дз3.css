@@ -1,0 +1,27 @@
+.red-text {
+  color: red;
+}
+
+.green-text {
+  color: green;
+}
+
+.italic-text {
+  font-style: italic;
+}
+
+.bold-text {
+  font-weight: bold;
+}
+
+.list-green {
+  color: green;
+}
+
+.subitem-red {
+  color: red;
+}
+
+.subitem-blue {
+  color: blue;
+}
